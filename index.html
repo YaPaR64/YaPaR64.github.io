@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>YaPaR</title></head>
-<body style="font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px">
-<h1>YaPaR</h1>
-<p>Indie games for Android.</p>
-<ul><li><a href="https://play.google.com/store/apps/details?id=com.yapar.dino">Dino: Pixel Tap Runner</a> – <a href="/dino-privacy/">privacy policy</a></li></ul>
-<p>Contact: <a href="mailto:yapar994@gmail.com">yapar994@gmail.com</a></p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YaPaR Games</title>
+<meta name="description" content="Indie games for Android by YaPaR: Iron Pact (free beta) and Dino: Pixel Tap Runner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#1b1035; --card:#2a1c52; --ink:#fff; --muted:#c9bfef; --gold:#ffcf3f; --green:#3ddc84; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% 0, #3b2380, var(--bg) 60%); background-color:var(--bg);
+         color:var(--ink); font:16px/1.5 "Baloo 2", system-ui, sans-serif; min-height:100vh; }
+  main { max-width:520px; margin:0 auto; padding:32px 16px 48px; }
+  h1 { margin:0; text-align:center; font-size:34px; font-weight:800; letter-spacing:.5px; }
+  .sub { text-align:center; color:var(--muted); margin:2px 0 24px; }
+  .card { display:block; background:var(--card); border-radius:22px; overflow:hidden; margin-bottom:22px;
+          text-decoration:none; color:inherit; box-shadow:0 10px 30px rgba(0,0,0,.35); border:2px solid rgba(255,255,255,.08); }
+  .shot { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
+  .dino .shot { object-position:50% 45%; }
+  .body { padding:14px 16px 18px; }
+  .head { display:flex; gap:12px; align-items:center; }
+  .head img { width:60px; height:60px; border-radius:14px; flex:none; }
+  .head h2 { margin:0; font-size:22px; line-height:1.15; font-weight:800; }
+  .tag { display:inline-block; font-size:13px; font-weight:800; padding:1px 10px; border-radius:99px; margin-top:4px; }
+  .beta .tag { background:var(--gold); color:#2a1c52; }
+  .dino .tag { background:var(--green); color:#10301f; }
+  p.desc { margin:10px 0 14px; color:var(--muted); }
+  .btn { display:block; text-align:center; font-weight:800; font-size:19px; padding:12px; border-radius:14px; }
+  .beta .btn { background:var(--gold); color:#2a1c52; }
+  .dino .btn { background:var(--green); color:#10301f; }
+  .note { font-size:13px; color:var(--muted); text-align:center; margin:8px 0 0; }
+  footer { text-align:center; font-size:14px; color:var(--muted); }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>YaPaR Games</h1>
+  <p class="sub">Indie games for Android</p>
+
+  <a class="card beta" href="https://groups.google.com/g/iron-pact-testers">
+    <img class="shot" src="img/ironpact_shot.jpg" alt="Iron Pact heroes">
+    <div class="body">
+      <div class="head">
+        <img src="img/ironpact_icon.png" alt="">
+        <div><h2>Iron Pact: Guild &amp; Dungeon</h2><span class="tag">FREE BETA</span></div>
+      </div>
+      <p class="desc">Cute chibi RPG: build your guild town, pick a hero, beat the dungeon bosses. Play it free before launch!</p>
+      <span class="btn">Join the beta</span>
+      <p class="note">Join the Google group, then you can install it from Google Play.</p>
+    </div>
+  </a>
+
+  <a class="card dino" href="https://play.google.com/store/apps/details?id=com.yapar.dino">
+    <img class="shot" src="img/dino_shot.jpg" alt="Dino: Pixel Tap Runner gameplay">
+    <div class="body">
+      <div class="head">
+        <img src="img/dino_icon.png" alt="">
+        <div><h2>Dino: Pixel Tap Runner</h2><span class="tag">ON GOOGLE PLAY</span></div>
+      </div>
+      <p class="desc">One-tap pixel runner with 3 worlds: Classic, Fly and Angry. How far can you go?</p>
+      <span class="btn">Get it on Google Play</span>
+    </div>
+  </a>
+
+  <footer>
+    <a href="/dino-privacy/">Dino privacy policy</a> · <a href="/ironpact-privacy/">Iron Pact privacy policy</a><br>
+    Contact: <a href="mailto:yapar994@gmail.com">yapar994@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
